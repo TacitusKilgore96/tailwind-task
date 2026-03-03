@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Spinnaker&display=swap");
+
+@theme {
+  /* colors */
+  --color-ash-gray: #a3c7bd;
+  --color-azure-web: #d4e4e1;
+  --color-misty-rose: #feeae3;
+  --color-snow: #f7f3f2;
+  --color-eerie-black: #232323;
+  --color-silver: #b8b8b9;
+  --color-white: #fdfdfd;
+
+  /* fonts */
+  --font-spinnaker: "font-spinnaker", sans-serif;
+
+}
